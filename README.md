@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂神行云(ShenXingYun)**
 >
-> [访问官网](https://eoht.net/serve/airport/shenxing) · [查看套餐与优惠码](https://eoht.net/serve/airport/shenxing#shenxing-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/shenxing#shenxing-speed-test) · [查看解锁图](https://eoht.net/serve/airport/shenxing#shenxing-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/shenxing" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/shenxing#shenxing-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/shenxing#shenxing-speed-test) · [查看解锁图](https://eoht.net/serve/airport/shenxing#shenxing-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：尝鲜包 ¥23/月、120GB/月；年付特惠 ¥96/年、60GB/月，**不参与新人优惠**。
 > - **线路与订阅**：VLESS、1 倍率、不限设备；常规套餐 IPLC、年付特惠 IEPL。提供自研客户端，没有不限时套餐。
