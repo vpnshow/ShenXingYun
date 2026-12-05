@@ -1,6 +1,6 @@
 <a id="shenxing-vpn-review"></a>
 
-# 神行云(ShenXingYun)VPN官网入口｜新人 7 折优惠码｜套餐与测速图
+# 神行云机场（ShenXingYun）VPN评测：官网入口、专线套餐与新人优惠
 
 ![神行云(ShenXingYun)](https://i.eoht.net/airport/shenxing_logo.webp)
 
@@ -13,7 +13,7 @@
 >
 > - **入门方案**：尝鲜包 ¥23/月、120GB/月；年付特惠 ¥96/年、60GB/月，**不参与新人优惠**。
 > - **线路与订阅**：VLESS、1 倍率、不限设备；常规套餐 IPLC、年付特惠 IEPL。提供自研客户端，没有不限时套餐。
-> - **新人优惠**：新客下单可用 `sx0077` 享 7 折，年付特惠版除外，购买前核对所选套餐与实付金额。
+> - **新人优惠**：新客使用 `sx0077` 享 7 折。选择适用的常规年付套餐时，按年付标价再打 7 折，**¥96 年付特惠版除外**。
 >
 
 神行云（ShenXingYun）于 **2025 年**开业，主打**专线节点与 VLESS 协议**，面向晚高峰连接、AI 工具访问、流媒体观看及多设备使用场景。尝鲜包为 **¥23/月、120GB/月**；年付特惠版为 **¥96/年、60GB/月**，折合 **¥8/月**。新客下单使用优惠码 `sx0077` 享 **7 折**，**年付特惠版不参与优惠**。
@@ -38,7 +38,7 @@
 - **原生 IP 与解锁**：品牌资料称采用原生家宽 IP，支持 Netflix、X、Disney+、YouTube，以及 ChatGPT、Gemini、Claude 等 AI 服务；可结合[解锁图](https://eoht.net/serve/airport/shenxing#shenxing-unlock-test)与节点当前标注选择地区。
 - **倍率与设备**：套餐标注全节点 **1 倍率**，不限设备连接数，可多端同时使用。
 - **速率说明**：常规套餐标注不限速、单节点最高 **2.5Gbps**；实际速度会受节点负载、本地运营商与使用时段影响。
-- **客户端与通用订阅**：提供自研客户端。需要导入 Clash、v2ray 或 Shadowrocket 等第三方客户端时，**联系在线客服获取通用订阅导入方式**，并确认客户端支持相应协议与订阅格式。
+- **客户端与通用订阅**：提供自研客户端。使用 Clash、v2ray 或 Shadowrocket 时，需**联系在线客服获取通用订阅导入方式**，再按[客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)导入适配链接。
 - **流量规则**：周期套餐按月提供流量；年付特惠版从购买日起每 30 天刷新 60GB，没有不限时流量包。
 
 <a id="shenxing-vpn-plans"></a>
@@ -48,7 +48,7 @@
 > [!TIP]
 > **新人优惠与价格说明**
 >
-> - **新客 7 折优惠码**：`sx0077`，**年付特惠版不参与**。
+> - **新客 7 折优惠码**：`sx0077`。选择常规套餐的年付周期时，按购买页显示的年付标价再享 7 折，**年付特惠版不参与**。
 > - 年付特惠版为 **¥96/年**，折合 **¥8/月**，不参与上述优惠；购买时需一次支付全年费用。
 > - 下表列出**使用优惠码前的套餐标价**，流量为每月额度，月付与年付金额分别为对应周期总额。
 >
@@ -116,7 +116,7 @@
 
 ### 通用订阅怎么获取？
 
-神行云提供自研客户端。使用第三方客户端时，需**联系在线客服获取通用订阅导入方式**，并说明自己的系统与客户端。获取适配链接后，可参考[Clash Verge Rev 教程](https://eoht.net/serve/antiwall/clash-verge-rev)、[Shadowrocket 教程](https://eoht.net/serve/antiwall/shadowrocket)或[客户端教程汇总](https://eoht.net/serve/antiwall/summary)完成配置。
+神行云提供自研客户端。使用第三方客户端时，需**联系在线客服获取通用订阅导入方式**，并说明自己的系统与客户端。获取适配链接后，可参考[Clash Verge Rev 教程](https://eoht.net/serve/antiwall/clash-verge-rev)或[Shadowrocket 教程](https://eoht.net/serve/antiwall/shadowrocket)完成配置。
 
 <a id="shenxing-one-time-plans"></a>
 
